@@ -1,3 +1,5 @@
+<p align="center"><img src="https://avatars.githubusercontent.com/u/279674096?v=4" width="100" alt="Soneka Software logo" /></p>
+
 ![Soneka Software](assets/banner.svg)
 
 Independent software engineering and product development.
